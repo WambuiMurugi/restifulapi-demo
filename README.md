@@ -132,15 +132,15 @@ This minimal example is your “Hello World” for RESTful APIs.
 Helped me understand REST architecture basics. ]
 
 “Show me how to build a REST API in Go
- [rovided Go boilerplate for server setup and JSON responses.
+ [Provided Go boilerplate for server setup and JSON responses.
  Guided me in creating the initial code structure.]
 
  “How do I test an API using curl?
-  [isted sample commands for GET and POST requests.
+  [Listed sample commands for GET and POST requests.
    Useful for debugging and validating my endpoints.]
    
 “How do I fix Go port binding errors?
-[ Explained how to check running processes and free ports.
+[Explained how to check running processes and free ports.
  Solved my “port already in use” error quickly.]
 
 
@@ -177,4 +177,5 @@ This experience showed how AI can boost productivity and make learning new tech 
 
 **Author** [Lydia Wambui]
 | **GitHub Repo Link** [https://github.com/WambuiMurugi/restifulapi-demo/blob/main/README.md]
+
 
